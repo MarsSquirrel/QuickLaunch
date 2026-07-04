@@ -1,0 +1,40 @@
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+
+# Xcode workspace
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.swo
+
+# Archive files
+*.xcarchive
+
+# Signing (never commit these)
+*.p12
+*.mobileprovision
+
+# Optional: local config overrides (if you ever add them)
+*.xcconfig
+
+# Playground
+timeline.xctimeline
+playground.xcworkspace
+
+# Crash reports
+*.crash
