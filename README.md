@@ -5,6 +5,8 @@
 
 A lightweight macOS menu bar tool for quickly browsing, filtering, and opening development projects. Built for developers who switch between Roblox, Node, Rust, and other projects constantly.
 
+<img width="1888" height="1314" alt="Demo" src="https://github.com/user-attachments/assets/87bd6c12-acf6-4726-ae82-7bd059312c27" />
+
 ---
 
 > [!CAUTION]
